@@ -1,0 +1,7 @@
+{
+  "platform": "linux",
+  "sshd": {"permitrootlogin": "yes", "x11forwarding": "yes"},
+  "uid0_users": ["root", "yedek"],
+  "shadow_mode": 420,
+  "listening": [{"addr": "0.0.0.0", "port": 22}, {"addr": "0.0.0.0", "port": 6379}]
+}

@@ -1,0 +1,17 @@
+{
+  "platform": "windows",
+  "fw_domain": 1, "fw_private": 1, "fw_public": 0,
+  "smb1_server": 1, "smb1_client_start": 2, "smb_signing_required": 0,
+  "rdp_deny": 0, "rdp_nla": 0,
+  "uac_lua": 1, "uac_admin_prompt": 0,
+  "autologon": "1", "autologon_password_set": true,
+  "llmnr": null, "wdigest": 1, "lsa_ppl": null,
+  "defender_rt_disabled": 1, "ps_scriptblock_logging": null,
+  "guest_enabled": true,
+  "listening": [
+    {"addr": "0.0.0.0", "port": 3389},
+    {"addr": "0.0.0.0", "port": 445},
+    {"addr": "127.0.0.1", "port": 3306},
+    {"addr": "::", "port": 23}
+  ]
+}
